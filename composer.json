@@ -1,0 +1,17 @@
+{
+    "name": "amine/mohamed-pokedex",
+    "autoload": {
+        "psr-4": {
+            "Amine\\MohamedPokedex\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Amine HIDAOUI",
+            "email": "kametocorp1234@gmail.com"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.7"
+    }
+}
