@@ -1,4 +1,4 @@
-# 🔴 Mohamed Pokédex
+# 🔴 Projet Pokédex
 
 > **Un site vitrine moderne et accessible dédié aux Pokémon de légende.**
 
