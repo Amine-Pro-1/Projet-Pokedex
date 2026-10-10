@@ -1,8 +1,8 @@
 {
-    "name": "amine/mohamed-pokedex",
+    "name": "amine/projet-pokedex",
     "autoload": {
         "psr-4": {
-            "Amine\\MohamedPokedex\\": "src/"
+            "Amine\\ProjetPokedex\\": "src/"
         }
     },
     "authors": [
