@@ -4,7 +4,7 @@
 
 ## 📌 À propos du projet
 
-**Mohamed Pokédex** est un projet de site vitrine conçu pour présenter de manière simple, fluide et interactive les **3 Pokémon de départ (starters)** emblématiques de la toute première génération.
+**Pokédex** est un projet de site vitrine conçu pour présenter de manière simple, fluide et interactive les **3 Pokémon de départ (starters)** emblématiques de la toute première génération.
 
 Que vous soyez un passionné nostalgique ou un curieux découvrant l'univers Pokémon, ce Pokédex personnalisé réunit les informations essentielles sur ces créatures mythiques en un seul endroit.
 
@@ -33,12 +33,12 @@ Chaque fiche Pokémon propose un aperçu visuel élégant avec ses caractéristi
 # Installation
 
 ```bash
-git clone <URL_DU_REPOSITORY>
+git clone https://github.com/Amine-Pro-1/Projet-Pokedex.git
 ```
 
 - Installer les dépendances : `composer install`
 - Créer un fichier `.env` à la racine avec les variables `DB_HOST`, `DB_PORT`, `DB_USERNAME`, `DB_PASSWORD` et `DB_NAME` (modèle fourni dans `.env.example`).
-- Créer les tables : exécuter les scripts du dossier `sql/` dans le SQL Editor de TiDB Cloud (`BDD_Pokedex1.sql`, puis les scripts de création des types, des statistiques, des Pokémon et de l'association Pokémon - type).
+- Créer la base : exécuter `sql/amine_pokedex_bdd.sql` (base, tables et données), puis mettre `DB_NAME=amine_pokedex_bdd` dans le `.env`.
 - Ouvrir le dossier du projet dans le navigateur (par exemple avec WAMP) : il redirige vers la liste des Pokémon.
 
 ---
@@ -57,7 +57,8 @@ Projet-Pokedex/
 │   └── index.php          # redirection vers pages/pokedex.php
 ├── public/
 │   └── style.css          # mise en forme
-├── sql/                   # scripts SQL de création de la base
+├── sql/
+│   └── amine_pokedex_bdd.sql  # création de la base et données
 ├── index.php              # redirection quand on ouvre le dossier en local
 ├── vercel.json            # configuration du déploiement Vercel
 ├── composer.json
@@ -68,10 +69,14 @@ Projet-Pokedex/
 
 ## Déploiement sur Vercel
 
-Le site est hébergé gratuitement sur [Vercel](https://vercel.com). Le fichier `vercel.json` indique à Vercel d'exécuter les fichiers PHP du dossier `api/` (runtime `vercel-php@0.7.4`, PHP 8.3), de rediriger l'adresse `/` vers la page d'accueil et de servir les fichiers du dossier `public/`.
+Le projet est configuré pour un hébergement sur [Vercel](https://vercel.com). Le fichier `vercel.json` indique à Vercel d'exécuter les fichiers PHP du dossier `api/` (runtime `vercel-php@0.7.4`, PHP 8.3), de rediriger l'adresse `/` vers la page d'accueil et de servir les fichiers du dossier `public/`.
 
 1. Envoyer le projet sur GitHub (`git push`). Le fichier `.env` ne doit **pas** être envoyé : il est dans le `.gitignore`. Vérifier avec `git ls-files .env`, qui ne doit rien afficher.
 2. Sur Vercel : **Add New > Project**, importer le dépôt GitHub, laisser **Framework Preset** sur **Other**.
 3. Dans **Settings > Environment Variables**, créer les 5 variables du fichier `.env` avec les mêmes noms et les mêmes valeurs : `DB_HOST`, `DB_PORT`, `DB_USERNAME`, `DB_PASSWORD`, `DB_NAME`.
 4. Lancer (ou relancer) le déploiement : **Deployments > Redeploy**. L'adresse du site est de la forme `https://nom-du-projet.vercel.app`.
 5. Si la page affiche « Connexion à la base de données impossible », vérifier les variables à l'étape 3 et la liste des adresses IP autorisées du cluster sur TiDB Cloud.
+
+## Compte rendu
+
+Le contexte, la démarche et le bilan sont présentés sur [mhidaoui.fr](https://mhidaoui.fr).
