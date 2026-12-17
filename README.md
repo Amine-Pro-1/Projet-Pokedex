@@ -2,8 +2,6 @@
 
 > **Un site vitrine moderne et accessible dédié aux Pokémon de légende.**
 
-**Démo en ligne :** https://projet-pokedex-six.vercel.app
-
 ## 📌 À propos du projet
 
 **Pokédex** est un projet de site vitrine conçu pour présenter de manière simple, fluide et interactive les **3 Pokémon de départ (starters)** emblématiques de la toute première génération.
@@ -71,7 +69,7 @@ Projet-Pokedex/
 
 ## Déploiement sur Vercel
 
-Le projet est configuré pour un hébergement sur [Vercel](https://vercel.com). Le fichier `vercel.json` indique à Vercel d'exécuter les fichiers PHP du dossier `api/` (runtime `vercel-php@0.7.4`, PHP 8.3), de rediriger l'adresse `/` vers la page d'accueil et de servir les fichiers du dossier `public/`.
+Le projet est en ligne sur [Vercel](https://vercel.com) : https://projet-pokedex-six.vercel.app Le fichier `vercel.json` indique à Vercel d'exécuter les fichiers PHP du dossier `api/` (runtime `vercel-php@0.7.4`, PHP 8.3), de rediriger l'adresse `/` vers la page d'accueil et de servir les fichiers du dossier `public/`.
 
 1. Envoyer le projet sur GitHub (`git push`). Le fichier `.env` ne doit **pas** être envoyé : il est dans le `.gitignore`. Vérifier avec `git ls-files .env`, qui ne doit rien afficher.
 2. Sur Vercel : **Add New > Project**, importer le dépôt GitHub, laisser **Framework Preset** sur **Other**.
