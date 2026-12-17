@@ -2,6 +2,8 @@
 
 > **Un site vitrine moderne et accessible dédié aux Pokémon de légende.**
 
+**Démo en ligne :** https://projet-pokedex-six.vercel.app
+
 ## 📌 À propos du projet
 
 **Pokédex** est un projet de site vitrine conçu pour présenter de manière simple, fluide et interactive les **3 Pokémon de départ (starters)** emblématiques de la toute première génération.
