@@ -69,7 +69,7 @@ Projet-Pokedex/
 
 ## Déploiement sur Vercel
 
-Le projet est en ligne sur [Vercel](https://vercel.com) : https://projet-pokedex-six.vercel.app Le fichier `vercel.json` indique à Vercel d'exécuter les fichiers PHP du dossier `api/` (runtime `vercel-php@0.7.4`, PHP 8.3), de rediriger l'adresse `/` vers la page d'accueil et de servir les fichiers du dossier `public/`.
+Le projet est en ligne sur [Vercel](https://vercel.com) : https://projet-pokedex-six.vercel.app. Le fichier `vercel.json` indique à Vercel d'exécuter les fichiers PHP du dossier `api/` (runtime `vercel-php@0.7.4`, PHP 8.3), de rediriger l'adresse `/` vers la page d'accueil et de servir les fichiers du dossier `public/`.
 
 1. Envoyer le projet sur GitHub (`git push`). Le fichier `.env` ne doit **pas** être envoyé : il est dans le `.gitignore`. Vérifier avec `git ls-files .env`, qui ne doit rien afficher.
 2. Sur Vercel : **Add New > Project**, importer le dépôt GitHub, laisser **Framework Preset** sur **Other**.
